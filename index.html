@@ -1,1 +1,292 @@
 
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FrancoContact Canada : services professionnels de centre d'appels, service à la clientèle et gestion des communications.">
+<title>FrancoContact Canada | Service à la clientèle</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: #243247;
+  line-height: 1.6;
+  background: #ffffff;
+}
+
+header {
+  background: #ffffff;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.logo {
+  color: #0755a5;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span { color: #1596dc; }
+
+nav a {
+  text-decoration: none;
+  color: #26364a;
+  margin: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover { color: #1596dc; }
+
+.hero {
+  background: linear-gradient(120deg,#073b78,#087bc1);
+  color: white;
+  text-align: center;
+  padding: 105px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffffff;
+  color: #0755a5;
+  padding: 14px 27px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover { background: #e8f4ff; }
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  color: #0755a5;
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 17px;
+}
+
+.services {
+  background: #f2f7fc;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+  text-align: center;
+}
+
+.service-card h3 {
+  color: #087bc1;
+  margin-bottom: 12px;
+}
+
+.icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.advantages {
+  text-align: center;
+  background: #ffffff;
+}
+
+.advantages p {
+  max-width: 750px;
+  margin: 12px auto;
+}
+
+.contact {
+  background: #f2f7fc;
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px auto;
+}
+
+.contact-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 650px;
+  margin: auto;
+}
+
+footer {
+  background: #073b78;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  header { justify-content: center; gap: 12px; }
+  nav { text-align: center; }
+  .hero h1 { font-size: 32px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FRANCO<span>CONTACT</span> CANADA</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <h1>Votre partenaire en relation clientèle</h1>
+  <p>
+    FrancoContact Canada accompagne les entreprises
+    dans la gestion de leurs communications et de leur
+    service à la clientèle.
+  </p>
+  <a class="btn" href="#contact">Demander une soumission</a>
+</section>
+
+<section id="apropos">
+  <h2 class="section-title">Bienvenue chez FrancoContact Canada</h2>
+  <div class="about">
+    <p>
+      FrancoContact Canada est un projet de centre d'appels
+      francophone qui vise à offrir aux entreprises des
+      solutions professionnelles de communication.
+    </p>
+    <p>
+      Notre objectif est de faciliter les échanges entre
+      les entreprises et leurs clients grâce à un service
+      courtois, efficace et personnalisé.
+    </p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2 class="section-title">Nos services</h2>
+
+  <div class="grid">
+
+    <div class="service-card">
+      <div class="icon">☎️</div>
+      <h3>Appels entrants</h3>
+      <p>
+        Réception des appels, renseignements,
+        prise de messages et assistance à la clientèle.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">📞</div>
+      <h3>Appels sortants</h3>
+      <p>
+        Suivi de clientèle, appels de courtoisie,
+        sondages et communications commerciales.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">💬</div>
+      <h3>Service à la clientèle</h3>
+      <p>
+        Accompagnement des clients,
+        traitement des demandes et suivi des dossiers.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon">🏢</div>
+      <h3>Solutions aux entreprises</h3>
+      <p>
+        Des services adaptés aux besoins des PME,
+        commerces, organismes et professionnels.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="advantages">
+  <h2 class="section-title">Pourquoi choisir FrancoContact ?</h2>
+  <p>✓ Un service professionnel en français.</p>
+  <p>✓ Une approche humaine et personnalisée.</p>
+  <p>✓ Des solutions adaptées à votre entreprise.</p>
+  <p>✓ Une attention particulière à la satisfaction client.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Parlons de votre projet</h2>
+
+  <div class="contact-box">
+    <p>
+      Vous recherchez un partenaire pour gérer
+      vos appels et votre service à la clientèle ?
+    </p>
+    <p>
+      Contactez FrancoContact Canada pour discuter
+      de vos besoins et obtenir une proposition adaptée.
+    </p>
+    <a class="btn" href="mailto:">Nous contacter par courriel</a>
+    <p><small>Nos coordonnées professionnelles seront ajoutées avant la publication définitive.</small></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>FRANCOCONTACT CANADA</strong></p>
+  <p>Votre partenaire en relation clientèle.</p>
+  <p>© 2026 FrancoContact Canada. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
+
